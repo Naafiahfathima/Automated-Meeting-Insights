@@ -1,0 +1,4 @@
+vosk==0.3.45
+imageio-ffmpeg==0.4.8
+langchain-groq==0.2.3
+langchain_openai==0.3.0
